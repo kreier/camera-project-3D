@@ -4,6 +4,7 @@
 [![CI & Code Quality](https://github.com/kreier/camera-project-3D/actions/workflows/ci.yml/badge.svg)](https://github.com/kreier/camera-project-3D/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Agentic Repo](https://img.shields.io/badge/Agentic%20Repo-Ready-emerald.svg)](AGENTS.md)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/camera-project-3D)
 
 > **Real-Time Edge Computer Vision & 3D LIDAR Guidance for the Visually Impaired.**
 > 
